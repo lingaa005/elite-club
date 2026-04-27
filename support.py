@@ -1,0 +1,1 @@
+print("This is the support module for the Elite Club Git & GitHub Workshop.")
